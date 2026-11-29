@@ -1,0 +1,51 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+.kotlin/
+*.dump.xml
+*_dump.xml
+*.png.tmp
+*.capture.png
+
+# Secrets & Environment variables
+.env
+*.env
+backend/.env
+backend/gemini_key.txt
+*gemini_key*.txt
+
+# Local databases & storage
+*.db
+*.sqlite*
+studysnap_rag.db
+backend/uploads/
+backend/storage/
+uploads/
+
+# Python cache & artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+scratch/
+
+
+# Personal editor settings
+.vscode/
+
+# Private config: each developer adds their own Firebase file
+app/google-services.json
+
+# IDE settings
+.idea/

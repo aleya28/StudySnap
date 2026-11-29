@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.StudySnap" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#0B1020</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:colorAccent">#ADA5FF</item>
+    </style>
+</resources>
